@@ -1,0 +1,369 @@
+[
+  {
+    "id": "pm-kisan-1",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "description": "Direct income support scheme for farmers",
+    "category": "Income Support",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "₹6,000 per year in three equal installments",
+      "Direct transfer to bank account",
+      "No middlemen involved",
+      "Covers all farmer families"
+    ],
+    "eligibility": [
+      "Small and marginal farmers",
+      "Landholding up to 2 hectares",
+      "Valid bank account",
+      "Aadhaar card required"
+    ],
+    "applicationProcess": [
+      "Visit nearest Common Service Centre (CSC)",
+      "Submit required documents",
+      "Get registered in PM-KISAN portal",
+      "Verification by local authorities"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land records (7/12 or 8A)",
+      "Bank account details",
+      "Mobile number"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://pmkisan.gov.in",
+      "email": "pmkisan@nic.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "soil-health-card-2",
+    "name": "Soil Health Card Scheme",
+    "description": "Provides soil health cards to farmers",
+    "category": "Soil Health",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Free soil testing",
+      "Nutrient recommendations",
+      "Improved crop yield",
+      "Reduced fertilizer costs"
+    ],
+    "eligibility": [
+      "All farmers",
+      "Landholding of any size",
+      "Valid land ownership"
+    ],
+    "applicationProcess": [
+      "Contact nearest soil testing lab",
+      "Submit soil sample",
+      "Receive soil health card",
+      "Follow recommendations"
+    ],
+    "requiredDocuments": [
+      "Land ownership proof",
+      "Aadhaar card",
+      "Soil sample"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://soilhealth.dac.gov.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "pradhan-mantri-fasal-bima-3",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "description": "Crop insurance scheme for farmers",
+    "category": "Insurance",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Comprehensive crop insurance",
+      "Low premium rates",
+      "Quick claim settlement",
+      "Weather-based coverage"
+    ],
+    "eligibility": [
+      "All farmers growing notified crops",
+      "Valid land records",
+      "Bank account mandatory"
+    ],
+    "applicationProcess": [
+      "Contact insurance company",
+      "Submit application form",
+      "Pay premium",
+      "Receive policy document"
+    ],
+    "requiredDocuments": [
+      "Land records",
+      "Bank account details",
+      "Aadhaar card",
+      "Crop details"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://pmfby.gov.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "kisan-credit-card-4",
+    "name": "Kisan Credit Card (KCC)",
+    "description": "Credit facility for farmers",
+    "category": "Credit",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Easy credit access",
+      "Low interest rates",
+      "Flexible repayment",
+      "Insurance coverage"
+    ],
+    "eligibility": [
+      "Farmers, tenant farmers, sharecroppers",
+      "Valid land records",
+      "Age 18-75 years"
+    ],
+    "applicationProcess": [
+      "Visit nearest bank branch",
+      "Submit application form",
+      "Provide required documents",
+      "Get KCC issued"
+    ],
+    "requiredDocuments": [
+      "Land records",
+      "Aadhaar card",
+      "Bank account",
+      "Income certificate"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://www.nabard.org"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "pradhan-mantri-kisan-sampada-5",
+    "name": "Pradhan Mantri Kisan SAMPADA Yojana",
+    "description": "Scheme for Agro-Marine Processing and Development",
+    "category": "Processing",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Infrastructure development",
+      "Processing unit setup",
+      "Cold chain facilities",
+      "Market linkages"
+    ],
+    "eligibility": [
+      "Food processing units",
+      "Farmer Producer Organizations",
+      "Cooperative societies",
+      "Private companies"
+    ],
+    "applicationProcess": [
+      "Submit project proposal",
+      "Technical evaluation",
+      "Financial appraisal",
+      "Sanction and implementation"
+    ],
+    "requiredDocuments": [
+      "Project report",
+      "Land documents",
+      "Financial statements",
+      "Technical specifications"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://mofpi.nic.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "pradhan-mantri-krishi-sinchai-6",
+    "name": "Pradhan Mantri Krishi Sinchai Yojana (PMKSY)",
+    "description": "Irrigation scheme for farmers",
+    "category": "Irrigation",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Water conservation",
+      "Efficient irrigation",
+      "Increased productivity",
+      "Drought mitigation"
+    ],
+    "eligibility": [
+      "Individual farmers",
+      "Farmer groups",
+      "Water user associations",
+      "Cooperative societies"
+    ],
+    "applicationProcess": [
+      "Submit application to district office",
+      "Technical verification",
+      "Approval and sanction",
+      "Implementation"
+    ],
+    "requiredDocuments": [
+      "Land records",
+      "Water source details",
+      "Project proposal",
+      "Financial documents"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://pmksy.gov.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "rashtriya-krishi-vikas-yojana-7",
+    "name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "description": "National Agriculture Development Programme",
+    "category": "Development",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Agriculture infrastructure",
+      "Technology adoption",
+      "Capacity building",
+      "Market development"
+    ],
+    "eligibility": [
+      "State governments",
+      "Farmer Producer Organizations",
+      "Cooperative societies",
+      "Private sector"
+    ],
+    "applicationProcess": [
+      "Submit project proposal",
+      "State level approval",
+      "Central government sanction",
+      "Implementation and monitoring"
+    ],
+    "requiredDocuments": [
+      "Project proposal",
+      "Financial estimates",
+      "Implementation plan",
+      "Monitoring framework"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://rkvy.nic.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "pradhan-mantri-kisan-maan-dhan-8",
+    "name": "Pradhan Mantri Kisan Maan Dhan Yojana (PMKMDY)",
+    "description": "Pension scheme for small and marginal farmers",
+    "category": "Pension",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Monthly pension ₹3,000",
+      "Life insurance coverage",
+      "Spouse pension",
+      "Government contribution"
+    ],
+    "eligibility": [
+      "Small and marginal farmers",
+      "Age 18-40 years",
+      "Landholding up to 2 hectares",
+      "Valid bank account"
+    ],
+    "applicationProcess": [
+      "Visit nearest CSC or bank",
+      "Submit application form",
+      "Pay monthly contribution",
+      "Start receiving pension at 60"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land records",
+      "Bank account details",
+      "Age proof"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://pmkmy.gov.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "pradhan-mantri-kisan-suryodaya-9",
+    "name": "Pradhan Mantri Kisan Suryodaya Yojana",
+    "description": "Solar power scheme for farmers",
+    "category": "Energy",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Solar pump installation",
+      "Reduced electricity costs",
+      "Irrigation support",
+      "Income from surplus power"
+    ],
+    "eligibility": [
+      "Individual farmers",
+      "Farmer groups",
+      "Cooperative societies",
+      "Valid land ownership"
+    ],
+    "applicationProcess": [
+      "Submit application to DISCOM",
+      "Technical feasibility check",
+      "Installation and commissioning",
+      "Grid connection"
+    ],
+    "requiredDocuments": [
+      "Land records",
+      "Aadhaar card",
+      "Bank account details",
+      "Electricity connection"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://mnre.gov.in"
+    },
+    "lastUpdated": "2024-01-01"
+  },
+  {
+    "id": "pradhan-mantri-kisan-urja-10",
+    "name": "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM)",
+    "description": "Solar power and water security scheme",
+    "category": "Energy",
+    "status": "Active",
+    "eligibleStates": ["All India"],
+    "benefits": [
+      "Solar pump installation",
+      "Grid-connected solar plants",
+      "Solarization of existing pumps",
+      "Income generation"
+    ],
+    "eligibility": [
+      "Individual farmers",
+      "Farmer groups",
+      "Cooperative societies",
+      "Valid land ownership"
+    ],
+    "applicationProcess": [
+      "Submit application to state agency",
+      "Technical evaluation",
+      "Installation and commissioning",
+      "Performance monitoring"
+    ],
+    "requiredDocuments": [
+      "Land records",
+      "Aadhaar card",
+      "Bank account details",
+      "Technical specifications"
+    ],
+    "contactInfo": {
+      "helpline": "1800-180-1551",
+      "website": "https://mnre.gov.in"
+    },
+    "lastUpdated": "2024-01-01"
+  }
+]

@@ -1,0 +1,196 @@
+{
+  "generalAdvice": [
+    {
+      "title": "Soil Testing Importance",
+      "content": "Regular soil testing helps determine nutrient levels and pH balance for optimal crop growth. Test your soil every 2-3 years to maintain soil health and optimize fertilizer use.",
+      "category": "testing"
+    },
+    {
+      "title": "pH Management",
+      "content": "Soil pH affects nutrient availability. Most crops prefer pH 6.0-7.5. Use lime to raise pH in acidic soils and sulfur to lower pH in alkaline soils.",
+      "category": "ph"
+    },
+    {
+      "title": "Organic Matter Benefits",
+      "content": "Adding organic matter improves soil structure, water retention, and nutrient availability. Use compost, manure, or green manure crops to increase organic matter content.",
+      "category": "organic"
+    },
+    {
+      "title": "Water Management",
+      "content": "Proper irrigation prevents waterlogging and drought stress. Use drip irrigation for water efficiency and avoid over-watering to prevent nutrient leaching.",
+      "category": "water"
+    },
+    {
+      "title": "Crop Rotation",
+      "content": "Rotating crops helps break pest cycles, improves soil structure, and maintains nutrient balance. Include legumes in rotation to fix nitrogen naturally.",
+      "category": "rotation"
+    }
+  ],
+  "testRecommendations": [
+    {
+      "testName": "Basic Soil Test",
+      "description": "Tests pH, N, P, K levels",
+      "frequency": "Annually",
+      "cost": "₹500-1000",
+      "benefits": ["Nutrient optimization", "Cost savings", "Yield improvement"],
+      "suitableCrops": ["Rice", "Wheat", "Maize", "Cotton"],
+      "soilTypes": ["All"],
+      "regions": ["All India"]
+    },
+    {
+      "testName": "Complete Soil Analysis",
+      "description": "Tests all macro and micronutrients",
+      "frequency": "Every 2-3 years",
+      "cost": "₹1500-2000",
+      "benefits": ["Comprehensive nutrient profile", "Micronutrient deficiency detection"],
+      "suitableCrops": ["High-value crops", "Fruits", "Vegetables"],
+      "soilTypes": ["All"],
+      "regions": ["All India"]
+    },
+    {
+      "testName": "Soil Health Card",
+      "description": "Government scheme for free soil testing",
+      "frequency": "Every 3 years",
+      "cost": "Free",
+      "benefits": ["Free testing", "Government recommendations", "Subsidy eligibility"],
+      "suitableCrops": ["All crops"],
+      "soilTypes": ["All"],
+      "regions": ["All India"]
+    }
+  ],
+  "fertilizerRecommendations": [
+    {
+      "fertilizer": "Urea",
+      "type": "Nitrogen",
+      "crops": ["Rice", "Wheat", "Maize", "Cotton"],
+      "soilTypes": ["All"],
+      "seasons": ["Kharif", "Rabi"],
+      "regions": ["All India"],
+      "applicationRate": "100-150 kg/ha",
+      "timing": "At planting and top dressing",
+      "method": "Broadcast or band placement",
+      "benefits": ["Promotes vegetative growth", "Increases yield", "Improves protein content"],
+      "precautions": ["Avoid over-application", "Split application recommended", "Store in dry place"]
+    },
+    {
+      "fertilizer": "DAP (Diammonium Phosphate)",
+      "type": "Phosphorus",
+      "crops": ["Rice", "Wheat", "Maize", "Cotton"],
+      "soilTypes": ["All"],
+      "seasons": ["Kharif", "Rabi"],
+      "regions": ["All India"],
+      "applicationRate": "50-75 kg/ha",
+      "timing": "At planting",
+      "method": "Band placement near roots",
+      "benefits": ["Root development", "Flowering", "Fruit setting"],
+      "precautions": ["Don't mix with urea", "Apply before planting", "Avoid contact with seeds"]
+    },
+    {
+      "fertilizer": "MOP (Muriate of Potash)",
+      "type": "Potassium",
+      "crops": ["Rice", "Wheat", "Maize", "Cotton"],
+      "soilTypes": ["All"],
+      "seasons": ["Kharif", "Rabi"],
+      "regions": ["All India"],
+      "applicationRate": "40-60 kg/ha",
+      "timing": "At planting",
+      "method": "Broadcast and mix with soil",
+      "benefits": ["Disease resistance", "Water use efficiency", "Quality improvement"],
+      "precautions": ["Avoid chloride-sensitive crops", "Don't apply to saline soils"]
+    },
+    {
+      "fertilizer": "Compost",
+      "type": "Organic",
+      "crops": ["All crops"],
+      "soilTypes": ["All"],
+      "seasons": ["All seasons"],
+      "regions": ["All India"],
+      "applicationRate": "5-10 tons/ha",
+      "timing": "Before planting",
+      "method": "Spread and mix with soil",
+      "benefits": ["Improves soil structure", "Increases water retention", "Provides micronutrients"],
+      "precautions": ["Use well-decomposed compost", "Avoid fresh manure", "Test for weed seeds"]
+    },
+    {
+      "fertilizer": "Vermicompost",
+      "type": "Organic",
+      "crops": ["Vegetables", "Fruits", "Flowers"],
+      "soilTypes": ["All"],
+      "seasons": ["All seasons"],
+      "regions": ["All India"],
+      "applicationRate": "2-5 tons/ha",
+      "timing": "Before planting",
+      "method": "Mix with topsoil",
+      "benefits": ["High nutrient content", "Improves soil biology", "Disease suppression"],
+      "precautions": ["Use fresh vermicompost", "Store in shade", "Avoid over-application"]
+    }
+  ],
+  "improvementTechniques": [
+    {
+      "name": "Organic Matter Addition",
+      "description": "Adding compost or manure to improve soil structure",
+      "benefits": ["Better water retention", "Improved nutrient availability", "Enhanced soil biology"],
+      "implementation": "Apply 5-10 tons/ha annually",
+      "cost": "Low to Medium",
+      "timeToEffect": "3-6 months",
+      "suitableSoilTypes": ["All"],
+      "addressesProblems": ["Poor structure", "Low fertility", "Water logging"],
+      "suitableRegions": ["All India"]
+    },
+    {
+      "name": "Green Manuring",
+      "description": "Growing and incorporating green manure crops",
+      "benefits": ["Nitrogen fixation", "Organic matter addition", "Weed suppression"],
+      "implementation": "Grow legumes for 45-60 days and incorporate",
+      "cost": "Low",
+      "timeToEffect": "2-3 months",
+      "suitableSoilTypes": ["All"],
+      "addressesProblems": ["Low nitrogen", "Poor structure", "Weed infestation"],
+      "suitableRegions": ["All India"]
+    },
+    {
+      "name": "Lime Application",
+      "description": "Adding lime to correct soil acidity",
+      "benefits": ["Raises soil pH", "Improves nutrient availability", "Reduces aluminum toxicity"],
+      "implementation": "Apply 1-2 tons/ha based on soil test",
+      "cost": "Medium",
+      "timeToEffect": "6-12 months",
+      "suitableSoilTypes": ["Acidic soils"],
+      "addressesProblems": ["Low pH", "Nutrient deficiency", "Aluminum toxicity"],
+      "suitableRegions": ["Eastern and Southern India"]
+    },
+    {
+      "name": "Gypsum Application",
+      "description": "Adding gypsum to improve sodic soils",
+      "benefits": ["Improves soil structure", "Reduces sodium content", "Better water infiltration"],
+      "implementation": "Apply 2-5 tons/ha based on soil test",
+      "cost": "Medium",
+      "timeToEffect": "6-12 months",
+      "suitableSoilTypes": ["Sodic soils"],
+      "addressesProblems": ["High sodium", "Poor drainage", "Soil crusting"],
+      "suitableRegions": ["Northwestern India"]
+    },
+    {
+      "name": "Biofertilizer Application",
+      "description": "Using beneficial microorganisms for soil health",
+      "benefits": ["Nitrogen fixation", "Phosphorus solubilization", "Disease suppression"],
+      "implementation": "Apply with seeds or soil",
+      "cost": "Low",
+      "timeToEffect": "1-2 months",
+      "suitableSoilTypes": ["All"],
+      "addressesProblems": ["Low fertility", "Disease incidence", "Poor soil biology"],
+      "suitableRegions": ["All India"]
+    },
+    {
+      "name": "Mulching",
+      "description": "Covering soil surface with organic or inorganic materials",
+      "benefits": ["Moisture conservation", "Weed suppression", "Temperature regulation"],
+      "implementation": "Apply 5-10 cm layer on soil surface",
+      "cost": "Low to Medium",
+      "timeToEffect": "Immediate",
+      "suitableSoilTypes": ["All"],
+      "addressesProblems": ["Moisture loss", "Weed growth", "Temperature stress"],
+      "suitableRegions": ["All India"]
+    }
+  ]
+}

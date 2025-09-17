@@ -1,0 +1,212 @@
+[
+  {
+    "crop": "Rice",
+    "variety": "Basmati",
+    "season": "Kharif",
+    "plantingMonth": 6,
+    "harvestingMonth": 10,
+    "duration": 120,
+    "regions": ["Punjab", "Haryana", "Uttar Pradesh", "Himachal Pradesh"],
+    "varieties": ["Pusa Basmati 1121", "Pusa Basmati 1509", "Pusa Basmati 1718", "Pusa Basmati 6"],
+    "soilType": "Clay loam",
+    "waterRequirement": "High",
+    "temperature": { "min": 20, "max": 35 },
+    "rainfall": { "min": 1000, "max": 2000 },
+    "spacing": "20x15 cm",
+    "seedRate": "20-25 kg/ha",
+    "fertilizer": {
+      "nitrogen": "120-150 kg/ha",
+      "phosphorus": "60-80 kg/ha",
+      "potassium": "60-80 kg/ha"
+    }
+  },
+  {
+    "crop": "Rice",
+    "variety": "Non-Basmati",
+    "season": "Kharif",
+    "plantingMonth": 6,
+    "harvestingMonth": 10,
+    "duration": 110,
+    "regions": ["West Bengal", "Odisha", "Andhra Pradesh", "Tamil Nadu", "Kerala"],
+    "varieties": ["Swarna", "Samba Mahsuri", "MTU 1010", "JGL 1798"],
+    "soilType": "Clay loam to sandy loam",
+    "waterRequirement": "High",
+    "temperature": { "min": 22, "max": 32 },
+    "rainfall": { "min": 1200, "max": 2500 },
+    "spacing": "20x15 cm",
+    "seedRate": "25-30 kg/ha",
+    "fertilizer": {
+      "nitrogen": "100-120 kg/ha",
+      "phosphorus": "50-60 kg/ha",
+      "potassium": "50-60 kg/ha"
+    }
+  },
+  {
+    "crop": "Wheat",
+    "variety": "Durum",
+    "season": "Rabi",
+    "plantingMonth": 11,
+    "harvestingMonth": 4,
+    "duration": 150,
+    "regions": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh", "Rajasthan"],
+    "varieties": ["HD 2967", "PBW 343", "DBW 17", "HD 3086"],
+    "soilType": "Well-drained loam",
+    "waterRequirement": "Medium",
+    "temperature": { "min": 10, "max": 25 },
+    "rainfall": { "min": 500, "max": 1000 },
+    "spacing": "22.5 cm row to row",
+    "seedRate": "40-50 kg/ha",
+    "fertilizer": {
+      "nitrogen": "120-150 kg/ha",
+      "phosphorus": "60-80 kg/ha",
+      "potassium": "40-60 kg/ha"
+    }
+  },
+  {
+    "crop": "Maize",
+    "variety": "Hybrid",
+    "season": "Kharif",
+    "plantingMonth": 6,
+    "harvestingMonth": 9,
+    "duration": 90,
+    "regions": ["Karnataka", "Andhra Pradesh", "Telangana", "Maharashtra", "Bihar"],
+    "varieties": ["NK 6240", "Pioneer 3396", "DKC 9108", "Bio 9681"],
+    "soilType": "Well-drained sandy loam",
+    "waterRequirement": "Medium",
+    "temperature": { "min": 18, "max": 30 },
+    "rainfall": { "min": 600, "max": 1200 },
+    "spacing": "60x25 cm",
+    "seedRate": "20-25 kg/ha",
+    "fertilizer": {
+      "nitrogen": "150-180 kg/ha",
+      "phosphorus": "80-100 kg/ha",
+      "potassium": "60-80 kg/ha"
+    }
+  },
+  {
+    "crop": "Cotton",
+    "variety": "BT Cotton",
+    "season": "Kharif",
+    "plantingMonth": 5,
+    "harvestingMonth": 12,
+    "duration": 180,
+    "regions": ["Gujarat", "Maharashtra", "Telangana", "Andhra Pradesh", "Punjab"],
+    "varieties": ["RCH 2", "Mech 162", "Bunny", "RCH 134"],
+    "soilType": "Black cotton soil",
+    "waterRequirement": "Medium to High",
+    "temperature": { "min": 20, "max": 35 },
+    "rainfall": { "min": 500, "max": 1000 },
+    "spacing": "90x60 cm",
+    "seedRate": "1.5-2 kg/ha",
+    "fertilizer": {
+      "nitrogen": "100-120 kg/ha",
+      "phosphorus": "60-80 kg/ha",
+      "potassium": "40-60 kg/ha"
+    }
+  },
+  {
+    "crop": "Sugarcane",
+    "variety": "Early",
+    "season": "Year Round",
+    "plantingMonth": 2,
+    "harvestingMonth": 12,
+    "duration": 300,
+    "regions": ["Uttar Pradesh", "Maharashtra", "Karnataka", "Tamil Nadu", "Andhra Pradesh"],
+    "varieties": ["Co 86032", "Co 0238", "Co 8371", "Co 86032"],
+    "soilType": "Deep, well-drained loam",
+    "waterRequirement": "High",
+    "temperature": { "min": 20, "max": 35 },
+    "rainfall": { "min": 1000, "max": 2000 },
+    "spacing": "90 cm row to row",
+    "seedRate": "35000-40000 setts/ha",
+    "fertilizer": {
+      "nitrogen": "200-250 kg/ha",
+      "phosphorus": "100-120 kg/ha",
+      "potassium": "100-120 kg/ha"
+    }
+  },
+  {
+    "crop": "Potato",
+    "variety": "Table",
+    "season": "Rabi",
+    "plantingMonth": 10,
+    "harvestingMonth": 2,
+    "duration": 120,
+    "regions": ["Uttar Pradesh", "West Bengal", "Bihar", "Punjab", "Gujarat"],
+    "varieties": ["Kufri Jyoti", "Kufri Pukhraj", "Kufri Bahar", "Kufri Chipsona"],
+    "soilType": "Sandy loam to loam",
+    "waterRequirement": "Medium",
+    "temperature": { "min": 15, "max": 25 },
+    "rainfall": { "min": 300, "max": 600 },
+    "spacing": "50x20 cm",
+    "seedRate": "2500-3000 kg/ha",
+    "fertilizer": {
+      "nitrogen": "120-150 kg/ha",
+      "phosphorus": "80-100 kg/ha",
+      "potassium": "100-120 kg/ha"
+    }
+  },
+  {
+    "crop": "Tomato",
+    "variety": "Hybrid",
+    "season": "Year Round",
+    "plantingMonth": 8,
+    "harvestingMonth": 12,
+    "duration": 120,
+    "regions": ["Andhra Pradesh", "Karnataka", "Maharashtra", "Gujarat", "Tamil Nadu"],
+    "varieties": ["Arka Rakshak", "Arka Abha", "Pusa Ruby", "Pusa Early Dwarf"],
+    "soilType": "Well-drained sandy loam",
+    "waterRequirement": "Medium",
+    "temperature": { "min": 18, "max": 28 },
+    "rainfall": { "min": 400, "max": 800 },
+    "spacing": "60x45 cm",
+    "seedRate": "200-250 g/ha",
+    "fertilizer": {
+      "nitrogen": "100-120 kg/ha",
+      "phosphorus": "60-80 kg/ha",
+      "potassium": "80-100 kg/ha"
+    }
+  },
+  {
+    "crop": "Onion",
+    "variety": "Bulb",
+    "season": "Rabi",
+    "plantingMonth": 11,
+    "harvestingMonth": 4,
+    "duration": 150,
+    "regions": ["Maharashtra", "Karnataka", "Gujarat", "Andhra Pradesh", "Tamil Nadu"],
+    "varieties": ["Agrifound Dark Red", "Agrifound Light Red", "Pusa Red", "Pusa White Round"],
+    "soilType": "Well-drained sandy loam",
+    "waterRequirement": "Low to Medium",
+    "temperature": { "min": 15, "max": 25 },
+    "rainfall": { "min": 300, "max": 600 },
+    "spacing": "15x10 cm",
+    "seedRate": "8-10 kg/ha",
+    "fertilizer": {
+      "nitrogen": "80-100 kg/ha",
+      "phosphorus": "60-80 kg/ha",
+      "potassium": "60-80 kg/ha"
+    }
+  },
+  {
+    "crop": "Chilli",
+    "variety": "Red",
+    "season": "Kharif",
+    "plantingMonth": 6,
+    "harvestingMonth": 10,
+    "duration": 120,
+    "regions": ["Andhra Pradesh", "Karnataka", "Tamil Nadu", "Maharashtra", "Gujarat"],
+    "varieties": ["Byadgi", "Guntur Sannam", "Kashmiri", "Jwala"],
+    "soilType": "Well-drained sandy loam",
+    "waterRequirement": "Medium",
+    "temperature": { "min": 20, "max": 30 },
+    "rainfall": { "min": 600, "max": 1000 },
+    "spacing": "60x45 cm",
+    "seedRate": "1-1.5 kg/ha",
+    "fertilizer": {
+      "nitrogen": "100-120 kg/ha",
+      "phosphorus": "60-80 kg/ha",
+      "potassium": "80-100 kg/ha"
+    }
+  }
+]

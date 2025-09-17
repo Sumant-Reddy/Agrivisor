@@ -1,0 +1,32 @@
+{
+  "name": "agrivisor",
+  "version": "1.0.0",
+  "description": "Agricultural Advisor Platform - Full Stack Application",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js",
+    "setup": "bash setup.sh",
+    "setup:windows": "setup.bat",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build",
+    "start": "cd backend && npm start & cd frontend && npm start"
+  },
+  "keywords": [
+    "agriculture",
+    "farming",
+    "weather",
+    "market-prices",
+    "crop-calendar",
+    "government-schemes",
+    "soil-advice",
+    "pest-control",
+    "pwa",
+    "telegram-bot",
+    "multilingual"
+  ],
+  "author": "AgriVisor Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

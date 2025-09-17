@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: agrivisor-backend
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_WEBHOOK_URL
+        sync: false
+      - key: OPEN_METEO_API_URL
+        value: https://api.open-meteo.com/v1
+      - key: AGMARKNET_BASE_URL
+        value: https://agmarknet.gov.in
+      - key: ENAM_BASE_URL
+        value: https://enam.gov.in
+      - key: HUGGINGFACE_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: WAY2SMS_API_KEY
+        sync: false
+      - key: WAY2SMS_SECRET_KEY
+        sync: false
+      - key: FRONTEND_URL
+        value: https://agrivisor.vercel.app
+      - key: CACHE_TTL
+        value: 3600000
+      - key: MAX_CACHE_SIZE
+        value: 100

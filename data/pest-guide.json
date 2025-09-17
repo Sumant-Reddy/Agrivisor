@@ -1,0 +1,447 @@
+[
+  {
+    "id": "aphid-1",
+    "name": "Aphids",
+    "scientificName": "Aphidoidea",
+    "type": "Insect",
+    "severity": "Medium",
+    "affectedCrops": ["Rice", "Wheat", "Cotton", "Vegetables", "Fruits"],
+    "symptoms": [
+      "Curled and distorted leaves",
+      "Sticky honeydew on leaves",
+      "Black sooty mold",
+      "Stunted plant growth",
+      "Yellowing of leaves",
+      "Wilting of young shoots"
+    ],
+    "seasonalActivity": ["spring", "summer"],
+    "treatment": [
+      {
+        "type": "organic",
+        "method": "Neem oil spray",
+        "dosage": "2-3ml per liter of water",
+        "frequency": "Weekly for 3-4 weeks",
+        "description": "Apply neem oil solution to affected plants"
+      },
+      {
+        "type": "biological",
+        "method": "Ladybird beetles",
+        "dosage": "Release 1000-2000 beetles per hectare",
+        "frequency": "As needed",
+        "description": "Natural predators for aphid control"
+      },
+      {
+        "type": "chemical",
+        "method": "Imidacloprid",
+        "dosage": "0.5ml per liter of water",
+        "frequency": "As needed",
+        "description": "Systemic insecticide for aphid control"
+      }
+    ],
+    "prevention": [
+      "Use reflective mulches",
+      "Plant trap crops like marigold",
+      "Encourage natural predators",
+      "Avoid over-fertilization with nitrogen",
+      "Regular field monitoring"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Proper spacing between plants",
+      "Remove weeds that host aphids",
+      "Use resistant varieties"
+    ]
+  },
+  {
+    "id": "stem-borer-2",
+    "name": "Stem Borer",
+    "scientificName": "Scirpophaga incertulas",
+    "type": "Insect",
+    "severity": "High",
+    "affectedCrops": ["Rice"],
+    "symptoms": [
+      "Dead hearts in vegetative stage",
+      "White heads in reproductive stage",
+      "Hollow stems",
+      "Reduced tillering",
+      "Poor grain filling"
+    ],
+    "seasonalActivity": ["kharif", "rabi"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Chlorantraniliprole",
+        "dosage": "0.4ml per liter of water",
+        "frequency": "At 15-20 days after transplanting",
+        "description": "Systemic insecticide for stem borer control"
+      },
+      {
+        "type": "biological",
+        "method": "Trichogramma wasps",
+        "dosage": "Release 50,000 wasps per hectare",
+        "frequency": "Weekly for 4 weeks",
+        "description": "Parasitic wasps for egg control"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Proper field sanitation",
+      "Avoid late planting",
+      "Monitor field regularly"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Deep plowing",
+      "Remove stubble after harvest",
+      "Use light traps"
+    ]
+  },
+  {
+    "id": "leaf-folder-3",
+    "name": "Leaf Folder",
+    "scientificName": "Cnaphalocrocis medinalis",
+    "type": "Insect",
+    "severity": "Medium",
+    "affectedCrops": ["Rice"],
+    "symptoms": [
+      "Rolled leaves",
+      "White streaks on leaves",
+      "Reduced photosynthesis",
+      "Poor grain development"
+    ],
+    "seasonalActivity": ["kharif"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Cartap hydrochloride",
+        "dosage": "2g per liter of water",
+        "frequency": "As needed",
+        "description": "Contact insecticide for leaf folder control"
+      },
+      {
+        "type": "biological",
+        "method": "Bacillus thuringiensis",
+        "dosage": "1-2g per liter of water",
+        "frequency": "Weekly",
+        "description": "Biological insecticide"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Avoid excessive nitrogen",
+      "Proper field drainage",
+      "Regular monitoring"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Field sanitation",
+      "Use light traps",
+      "Encourage natural enemies"
+    ]
+  },
+  {
+    "id": "brown-plant-hopper-4",
+    "name": "Brown Plant Hopper",
+    "scientificName": "Nilaparvata lugens",
+    "type": "Insect",
+    "severity": "High",
+    "affectedCrops": ["Rice"],
+    "symptoms": [
+      "Yellowing of leaves",
+      "Hopper burn",
+      "Stunted growth",
+      "Reduced tillering",
+      "Poor grain filling"
+    ],
+    "seasonalActivity": ["kharif"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Buprofezin",
+        "dosage": "1ml per liter of water",
+        "frequency": "As needed",
+        "description": "Insect growth regulator"
+      },
+      {
+        "type": "biological",
+        "method": "Metarhizium anisopliae",
+        "dosage": "2-3g per liter of water",
+        "frequency": "Weekly",
+        "description": "Fungal pathogen for hopper control"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Avoid excessive nitrogen",
+      "Proper field drainage",
+      "Regular monitoring"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Field sanitation",
+      "Use light traps",
+      "Encourage natural enemies"
+    ]
+  },
+  {
+    "id": "late-blight-5",
+    "name": "Late Blight",
+    "scientificName": "Phytophthora infestans",
+    "type": "Fungal Disease",
+    "severity": "High",
+    "affectedCrops": ["Potato", "Tomato"],
+    "symptoms": [
+      "Water-soaked lesions on leaves",
+      "White mold on underside of leaves",
+      "Dark brown spots on stems",
+      "Rapid plant death",
+      "Tuber rot in storage"
+    ],
+    "seasonalActivity": ["monsoon", "autumn"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Copper fungicide",
+        "dosage": "2-3g per liter of water",
+        "frequency": "Every 7-10 days",
+        "description": "Preventive spray before disease onset"
+      },
+      {
+        "type": "organic",
+        "method": "Bordeaux mixture",
+        "dosage": "1% solution",
+        "frequency": "Weekly",
+        "description": "Traditional copper-based fungicide"
+      }
+    ],
+    "prevention": [
+      "Use disease-free seed",
+      "Avoid overhead irrigation",
+      "Proper field drainage",
+      "Crop rotation with non-host crops"
+    ],
+    "culturalPractices": [
+      "Plant resistant varieties",
+      "Remove infected plant debris",
+      "Avoid working in wet fields",
+      "Proper storage conditions"
+    ]
+  },
+  {
+    "id": "powdery-mildew-6",
+    "name": "Powdery Mildew",
+    "scientificName": "Erysiphe cichoracearum",
+    "type": "Fungal Disease",
+    "severity": "Medium",
+    "affectedCrops": ["Cucumber", "Pumpkin", "Squash", "Grapes"],
+    "symptoms": [
+      "White powdery coating on leaves",
+      "Stunted growth",
+      "Reduced fruit quality",
+      "Premature leaf drop"
+    ],
+    "seasonalActivity": ["summer", "autumn"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Sulfur fungicide",
+        "dosage": "2-3g per liter of water",
+        "frequency": "Every 7-10 days",
+        "description": "Contact fungicide for powdery mildew"
+      },
+      {
+        "type": "organic",
+        "method": "Baking soda spray",
+        "dosage": "1 teaspoon per liter of water",
+        "frequency": "Weekly",
+        "description": "Home remedy for powdery mildew"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Proper plant spacing",
+      "Avoid overhead irrigation",
+      "Good air circulation"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Remove infected plant debris",
+      "Prune for better air circulation",
+      "Avoid excessive nitrogen"
+    ]
+  },
+  {
+    "id": "bacterial-blight-7",
+    "name": "Bacterial Blight",
+    "scientificName": "Xanthomonas oryzae",
+    "type": "Bacterial Disease",
+    "severity": "High",
+    "affectedCrops": ["Rice"],
+    "symptoms": [
+      "Water-soaked lesions on leaves",
+      "Yellowing of leaves",
+      "Wilting of plants",
+      "Reduced grain yield"
+    ],
+    "seasonalActivity": ["kharif"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Copper oxychloride",
+        "dosage": "2-3g per liter of water",
+        "frequency": "Every 7-10 days",
+        "description": "Bactericide for bacterial blight control"
+      },
+      {
+        "type": "biological",
+        "method": "Pseudomonas fluorescens",
+        "dosage": "2-3g per liter of water",
+        "frequency": "Weekly",
+        "description": "Biological control agent"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Avoid overhead irrigation",
+      "Proper field drainage",
+      "Field sanitation"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Remove infected plant debris",
+      "Avoid working in wet fields",
+      "Use disease-free seed"
+    ]
+  },
+  {
+    "id": "root-knot-nematode-8",
+    "name": "Root Knot Nematode",
+    "scientificName": "Meloidogyne incognita",
+    "type": "Nematode",
+    "severity": "High",
+    "affectedCrops": ["Tomato", "Chilli", "Brinjal", "Okra"],
+    "symptoms": [
+      "Galls on roots",
+      "Stunted growth",
+      "Yellowing of leaves",
+      "Reduced fruit yield",
+      "Wilting in hot weather"
+    ],
+    "seasonalActivity": ["year-round"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Carbofuran",
+        "dosage": "1-2kg per hectare",
+        "frequency": "At planting",
+        "description": "Nematicide for root knot nematode control"
+      },
+      {
+        "type": "biological",
+        "method": "Paecilomyces lilacinus",
+        "dosage": "2-3g per liter of water",
+        "frequency": "Monthly",
+        "description": "Fungal parasite of nematodes"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Crop rotation with non-host crops",
+      "Solarization of soil",
+      "Organic matter addition"
+    ],
+    "culturalPractices": [
+      "Deep plowing",
+      "Remove infected plant debris",
+      "Use clean planting material",
+      "Avoid over-irrigation"
+    ]
+  },
+  {
+    "id": "thrips-9",
+    "name": "Thrips",
+    "scientificName": "Thrips tabaci",
+    "type": "Insect",
+    "severity": "Medium",
+    "affectedCrops": ["Onion", "Garlic", "Chilli", "Cotton"],
+    "symptoms": [
+      "Silver streaks on leaves",
+      "Distorted growth",
+      "Reduced bulb size",
+      "Poor fruit quality"
+    ],
+    "seasonalActivity": ["summer", "autumn"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Spinosad",
+        "dosage": "0.5ml per liter of water",
+        "frequency": "As needed",
+        "description": "Natural insecticide for thrips control"
+      },
+      {
+        "type": "organic",
+        "method": "Neem oil spray",
+        "dosage": "2-3ml per liter of water",
+        "frequency": "Weekly",
+        "description": "Organic control for thrips"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Proper plant spacing",
+      "Regular field monitoring",
+      "Avoid excessive nitrogen"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Field sanitation",
+      "Use reflective mulches",
+      "Encourage natural enemies"
+    ]
+  },
+  {
+    "id": "whitefly-10",
+    "name": "Whitefly",
+    "scientificName": "Bemisia tabaci",
+    "type": "Insect",
+    "severity": "High",
+    "affectedCrops": ["Cotton", "Tomato", "Chilli", "Okra"],
+    "symptoms": [
+      "Yellowing of leaves",
+      "Sticky honeydew",
+      "Sooty mold",
+      "Virus transmission",
+      "Reduced fruit quality"
+    ],
+    "seasonalActivity": ["summer", "autumn"],
+    "treatment": [
+      {
+        "type": "chemical",
+        "method": "Acetamiprid",
+        "dosage": "0.5ml per liter of water",
+        "frequency": "As needed",
+        "description": "Systemic insecticide for whitefly control"
+      },
+      {
+        "type": "biological",
+        "method": "Encarsia formosa",
+        "dosage": "Release 1000-2000 wasps per hectare",
+        "frequency": "Weekly for 4 weeks",
+        "description": "Parasitic wasp for whitefly control"
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Proper plant spacing",
+      "Regular field monitoring",
+      "Avoid excessive nitrogen"
+    ],
+    "culturalPractices": [
+      "Crop rotation",
+      "Field sanitation",
+      "Use yellow sticky traps",
+      "Encourage natural enemies"
+    ]
+  }
+]
